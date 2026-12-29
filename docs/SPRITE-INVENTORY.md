@@ -1,0 +1,314 @@
+# 🎨 FireRed sprite inventory for Emerald Demoted
+
+🔢 Counts taken from the FireRed build tree on this system.
+
+- 🧑 Trainer front pics: 146
+- 🔙 Trainer back pics: 6
+- 🚶 People overworld sprites: 96
+- 🐾 Pokemon overworld sprites: 42
+- 🎒 Item icons: 215
+- 🐾 Pokemon front sprites: 420
+- 🐾 Pokemon back sprites: 418
+- 🎒 Pokemon party icons: 415
+
+## 🧑 Trainer front pics (146)
+
+- 🧑 Aqua Admin F
+- 🧑 Aqua Admin M
+- 🧑 Aqua Grunt F
+- 🧑 Aqua Grunt M
+- 🧑 Aqua Leader Archie
+- 🧑 Aroma Lady
+- 🧑 Battle Girl
+- 🧑 Beauty
+- 🧑 Biker
+- 🧑 Bird Keeper
+- 🧑 Black Belt
+- 🧑 Bug Catcher
+- 🧑 Bug Maniac
+- 🧑 Burglar
+- 🧑 Camper
+- 🧑 Champion Rival
+- 🧑 Champion Steven
+- 🧑 Channeler
+- 🧑 Collector
+- 🧑 Cool Couple
+- 🧑 Cool Trainer F
+- 🧑 Cool Trainer M
+- 🧑 Crush Girl
+- 🧑 Crush Kin
+- 🧑 Cue Ball
+- 🧑 Cycling Triathlete F
+- 🧑 Cycling Triathlete M
+- 🧑 Dragon Tamer
+- 🧑 Elite Four Agatha
+- 🧑 Elite Four Bruno
+- 🧑 Elite Four Drake
+- 🧑 Elite Four Glacia
+- 🧑 Elite Four Lance
+- 🧑 Elite Four Lorelei
+- 🧑 Elite Four Phoebe
+- 🧑 Elite Four Sidney
+- 🧑 Engineer
+- 🧑 Expert F
+- 🧑 Expert M
+- 🧑 Fisherman
+- 🧑 Gamer
+- 🧑 Gentleman
+- 🧑 Guitarist
+- 🧑 Hex Maniac
+- 🧑 Hiker
+- 🧑 Interviewer
+- 🧑 Juggler
+- 🧑 Kindler
+- 🧑 Lady
+- 🧑 Lass
+- 🧑 Leader Blaine
+- 🧑 Leader Brawly
+- 🧑 Leader Brock
+- 🧑 Leader Erika
+- 🧑 Leader Flannery
+- 🧑 Leader Giovanni
+- 🧑 Leader Koga
+- 🧑 Leader Lt Surge
+- 🧑 Leader Misty
+- 🧑 Leader Norman
+- 🧑 Leader Roxanne
+- 🧑 Leader Sabrina
+- 🧑 Leader Tate And Liza
+- 🧑 Leader Wallace
+- 🧑 Leader Wattson
+- 🧑 Leader Winona
+- 🧑 Leaf
+- 🧑 Magma Admin F
+- 🧑 Magma Admin M
+- 🧑 Magma Grunt F
+- 🧑 Magma Grunt M
+- 🧑 Magma Leader Maxie
+- 🧑 Ninja Boy
+- 🧑 Old Couple
+- 🧑 Painter
+- 🧑 Parasol Lady
+- 🧑 Picnicker
+- 🧑 Pokefan F
+- 🧑 Pokefan M
+- 🧑 Pokemaniac
+- 🧑 Pokemon Breeder
+- 🧑 Pokemon Ranger F
+- 🧑 Pokemon Ranger M
+- 🧑 Professor Oak
+- 🧑 Psychic F
+- 🧑 Psychic M
+- 🧑 Red
+- 🧑 Rich Boy
+- 🧑 Rival Early
+- 🧑 Rival Late
+- 🧑 Rocker
+- 🧑 Rocket Grunt F
+- 🧑 Rocket Grunt M
+- 🧑 Rs Aroma Lady
+- 🧑 Rs Beauty
+- 🧑 Rs Bird Keeper
+- 🧑 Rs Black Belt
+- 🧑 Rs Bug Catcher
+- 🧑 Rs Camper
+- 🧑 Rs Cool Trainer F
+- 🧑 Rs Cool Trainer M
+- 🧑 Rs Fisherman
+- 🧑 Rs Gentleman
+- 🧑 Rs Hiker
+- 🧑 Rs Lady
+- 🧑 Rs Lass
+- 🧑 Rs Picnicker
+- 🧑 Rs Pokemaniac
+- 🧑 Rs Pokemon Breeder F
+- 🧑 Rs Pokemon Breeder M
+- 🧑 Rs Pokemon Ranger F
+- 🧑 Rs Pokemon Ranger M
+- 🧑 Rs Psychic F
+- 🧑 Rs Psychic M
+- 🧑 Rs Ruin Maniac
+- 🧑 Rs Sailor
+- 🧑 Rs Sis And Bro
+- 🧑 Rs Swimmer F
+- 🧑 Rs Swimmer M
+- 🧑 Rs Tuber F
+- 🧑 Rs Twins
+- 🧑 Rs Young Couple
+- 🧑 Rs Youngster
+- 🧑 Ruby Sapphire Brendan
+- 🧑 Ruby Sapphire May
+- 🧑 Ruin Maniac
+- 🧑 Running Triathlete F
+- 🧑 Running Triathlete M
+- 🧑 Sailor
+- 🧑 School Kid F
+- 🧑 School Kid M
+- 🧑 Scientist
+- 🧑 Sis And Bro
+- 🧑 Sr And Jr
+- 🧑 Super Nerd
+- 🧑 Swimmer F
+- 🧑 Swimmer M
+- 🧑 Swimming Triathlete F
+- 🧑 Swimming Triathlete M
+- 🧑 Tamer
+- 🧑 Tuber F
+- 🧑 Tuber M
+- 🧑 Twins
+- 🧑 Wally
+- 🧑 Young Couple
+- 🧑 Youngster
+
+## 🔙 Trainer back pics (6)
+
+- 🔙 Leaf
+- 🔙 Old Man
+- 🔙 Pokedude
+- 🔙 Red
+- 🔙 Ruby Sapphire Brendan
+- 🔙 Ruby Sapphire May
+
+## 🚶 People overworld sprites (96)
+
+- 🚶 Agatha
+- 🚶 Balding Man
+- 🚶 Beauty
+- 🚶 Biker
+- 🚶 Bill
+- 🚶 Black Belt
+- 🚶 Blaine
+- 🚶 Blue
+- 🚶 Boy
+- 🚶 Brock
+- 🚶 Bruno
+- 🚶 Bug Catcher
+- 🚶 Cable Club Receptionist
+- 🚶 Cameraman
+- 🚶 Camper
+- 🚶 Captain
+- 🚶 Celio
+- 🚶 Channeler
+- 🚶 Chef
+- 🚶 Clerk
+- 🚶 Cooltrainer F
+- 🚶 Cooltrainer M
+- 🚶 Crush Girl
+- 🚶 Daisy
+- 🚶 Erika
+- 🚶 Fat Man
+- 🚶 Fisher
+- 🚶 Gba Kid
+- 🚶 Gentleman
+- 🚶 Giovanni
+- 🚶 Green Bike
+- 🚶 Green Fish
+- 🚶 Green Item
+- 🚶 Green Normal
+- 🚶 Green Surf
+- 🚶 Green Surf Run
+- 🚶 Green Vs Seeker Bike
+- 🚶 Gym Guy
+- 🚶 Hiker
+- 🚶 Koga
+- 🚶 Lance
+- 🚶 Lass
+- 🚶 Little Boy
+- 🚶 Little Girl
+- 🚶 Lorelei
+- 🚶 Lt Surge
+- 🚶 Man
+- 🚶 Mg Deliveryman
+- 🚶 Misty
+- 🚶 Mom
+- 🚶 Mr Fuji
+- 🚶 Nurse
+- 🚶 Old Man 1
+- 🚶 Old Man 2
+- 🚶 Old Man Lying Down
+- 🚶 Old Woman
+- 🚶 Picnicker
+- 🚶 Poke Maniac
+- 🚶 Policeman
+- 🚶 Prof Oak
+- 🚶 Red Bike
+- 🚶 Red Fish
+- 🚶 Red Item
+- 🚶 Red Normal
+- 🚶 Red Surf
+- 🚶 Red Surf Run
+- 🚶 Red Vs Seeker Bike
+- 🚶 Rich Boy
+- 🚶 Rocker
+- 🚶 Rocket F
+- 🚶 Rocket M
+- 🚶 Rs Brendan
+- 🚶 Rs May
+- 🚶 Sabrina
+- 🚶 Sailor
+- 🚶 Scientist
+- 🚶 Sitting Boy
+- 🚶 Swimmer F Land
+- 🚶 Swimmer F Water
+- 🚶 Swimmer M Land
+- 🚶 Swimmer M Water
+- 🚶 Teachy Tv Host
+- 🚶 Trainer Tower Dude
+- 🚶 Tuber F
+- 🚶 Tuber M Land
+- 🚶 Tuber M Water
+- 🚶 Union Room Receptionist
+- 🚶 Unused Male Receptionist
+- 🚶 Unused Man
+- 🚶 Unused Woman
+- 🚶 Woman 1
+- 🚶 Woman 2
+- 🚶 Woman 3
+- 🚶 Worker F
+- 🚶 Worker M
+- 🚶 Youngster
+
+## 🐾 Pokemon overworld sprites (42)
+
+- 🐾 Articuno
+- 🐾 Celebi
+- 🐾 Chansey
+- 🐾 Clefairy
+- 🐾 Cubone
+- 🐾 Deoxys A
+- 🐾 Deoxys D
+- 🐾 Deoxys N
+- 🐾 Doduo
+- 🐾 Entei
+- 🐾 Fearow
+- 🐾 Ho Oh
+- 🐾 Jigglypuff
+- 🐾 Kabuto
+- 🐾 Kangaskhan
+- 🐾 Lapras
+- 🐾 Lugia
+- 🐾 Machoke
+- 🐾 Machop
+- 🐾 Meowth
+- 🐾 Mew
+- 🐾 Mewtwo
+- 🐾 Moltres
+- 🐾 Nidoran F
+- 🐾 Nidoran M
+- 🐾 Nidorino
+- 🐾 Omanyte
+- 🐾 Pidgeot
+- 🐾 Pidgey
+- 🐾 Pikachu
+- 🐾 Poliwrath
+- 🐾 Psyduck
+- 🐾 Raikou
+- 🐾 Seel
+- 🐾 Slowbro
+- 🐾 Slowpoke
+- 🐾 Snorlax
+- 🐾 Spearow
+- 🐾 Suicune
+- 🐾 Voltorb
+- 🐾 Wigglytuff
+- 🐾 Zapdos
