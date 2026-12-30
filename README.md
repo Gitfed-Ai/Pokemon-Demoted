@@ -24,7 +24,7 @@ Trainers learned how to steal the power of Pokemon. It was outlawed, but over ti
 - [Sprite batches](docs/SPRITE-BATCHES.md)
 - [Source changes and patch notes](SOURCE-CHANGES.md)
 - [Cover reference](COVER.md)
-- Reports: [batch-next](reports/batch-next.md), [batch-next2](reports/batch-next2.md), [batch-next3](reports/batch-next3.md), [batch-next4](reports/batch-next4.md), [skill-tree fix](reports/skill-tree-fix.md), [community feature](reports/community-feature.md), [rename pass](reports/rename-pass.md), [batch-next7 all](reports/batch-next7-final.md), [batch-next8 all](reports/batch-next8-final.md), [batch-next9 all](reports/batch-next9-final.md)
+- Reports: [batch-next](reports/batch-next.md), [batch-next2](reports/batch-next2.md), [batch-next3](reports/batch-next3.md), [batch-next4](reports/batch-next4.md), [skill-tree fix](reports/skill-tree-fix.md), [community feature](reports/community-feature.md), [rename pass](reports/rename-pass.md), [batch-next7 all](reports/batch-next7-final.md), [batch-next8 all](reports/batch-next8-final.md), [batch-next9 all](reports/batch-next9-final.md), [batch-next10 last](reports/batch-next10-final.md)
 
 ## Rules of the build
 
@@ -35,10 +35,14 @@ Trainers learned how to steal the power of Pokemon. It was outlawed, but over ti
 - Unlock a job for its skills. You do not change into that job.
 - Equipment teaches skills. Skill tree node unlock gates equipping.
 - Guild halls, missions, dispatch, trucks, pet shop.
-- 59 named recruits across every town, route, guild hall, and gym.
+- 61 named recruits across every town, route, guild hall, and gym. Winnie and Pi join by invitation, never by egg.
 - Shiny people wear different hair and clothes colors; skin stays the same.
 - Recruit, trainer, story, and service NPCs stand as adult people; pointless town filler stays Pokemon with translator collars.
 - Licensed gym apprentices join after defeat; dispatch is balanced at 2,048 steps per mission day with a flat 100 pickup fee.
+- Pet eggs hatch pets, never people. Hatching grants a pet ribbon deed and ownership flag; pets never duel.
+- The PokeNav is the GUILDNAV, banner included. Filler Pokemon cry first, then their translator collar translates.
+- Generic attendants no longer all share the Mom, Daisy, Teala, and Scott bodies; battle bodies widened across 16 more adult donors.
+- FRLG placements remapped to adult bodies in data; Kanto stays unreachable from Hoenn for now.
 - Patch-only. No ROM is hosted here. Bring your own clean Emerald copy.
 
 Binary note: screenshots, sprites, patches and ROM files are binary and are not in this text snapshot. The cover image above is the repository cover already attached to this repo. See COVER.md.
