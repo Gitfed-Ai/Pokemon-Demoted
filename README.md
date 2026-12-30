@@ -1,10 +1,10 @@
-<img width="1920" height="1280" alt="Pokemon Demoted cover" src="https://github.com/user-attachments/assets/93d47f74-4f3b-44c8-8d4d-185169b4a890" />
-
 # Pokemon Demoted
 
 The first Pokemon game in which the Pokemon are completely demoted.
 
 Trainers learned how to steal the power of Pokemon. It was outlawed, but over time Pokemon became powerless and humans became the power users. Professors help hopefuls get their first teammate because hiring one is expensive. The rival town kids hate the protagonist: rivals and enemies.
+
+<img width="1920" height="1280" alt="Pokemon Demoted cover" src="https://github.com/user-attachments/assets/93d47f74-4f3b-44c8-8d4d-185169b4a890" />
 
 ## Game data dump
 
@@ -30,3 +30,7 @@ Trainers learned how to steal the power of Pokemon. It was outlawed, but over ti
 - Patch-only. No ROM is hosted here. Bring your own clean Emerald copy.
 
 Binary note: screenshots, sprites, patches and ROM files are binary and are not in this text snapshot. The cover image above is the repository cover already attached to this repo. See COVER.md.
+
+## Release
+
+Release asset, when available, is the IPS patch only, never a ROM. No patch in this repository yet: patch pending, no release asset.
