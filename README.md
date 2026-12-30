@@ -6,6 +6,14 @@ Trainers learned how to steal the power of Pokemon. It was outlawed, but over ti
 
 <img width="1920" height="1280" alt="Pokemon Demoted cover" src="https://github.com/user-attachments/assets/93d47f74-4f3b-44c8-8d4d-185169b4a890" />
 
+## Gallery
+
+![Oldale guild town proof](assets/proof-oldale.svg)
+
+![Dispatch mission proof](assets/proof-dispatch.svg)
+
+![Professor Birch lab coat proof](assets/proof-birch.svg)
+
 ## Game data dump
 
 - [Concept](docs/CONCEPT.md)
