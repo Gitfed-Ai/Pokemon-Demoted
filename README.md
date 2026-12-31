@@ -24,7 +24,7 @@ Trainers learned how to steal the power of Pokemon. It was outlawed, but over ti
 - [Sprite batches](docs/SPRITE-BATCHES.md)
 - [Source changes and patch notes](SOURCE-CHANGES.md)
 - [Cover reference](COVER.md)
-- Reports: [batch-next](reports/batch-next.md), [batch-next2](reports/batch-next2.md), [batch-next3](reports/batch-next3.md), [batch-next4](reports/batch-next4.md), [skill-tree fix](reports/skill-tree-fix.md), [community feature](reports/community-feature.md), [rename pass](reports/rename-pass.md), [batch-next7 all](reports/batch-next7-final.md), [batch-next8 all](reports/batch-next8-final.md), [batch-next9 all](reports/batch-next9-final.md), [batch-next10 last](reports/batch-next10-final.md), [batch-next11 pet overworld](reports/batch-next11-pet-overworld.md), [batch-next12 next](reports/batch-next12-next.md), [batch-next13 Pawmo](reports/batch-next13-pawmo.md)
+- Reports: [batch-next](reports/batch-next.md), [batch-next2](reports/batch-next2.md), [batch-next3](reports/batch-next3.md), [batch-next4](reports/batch-next4.md), [skill-tree fix](reports/skill-tree-fix.md), [community feature](reports/community-feature.md), [rename pass](reports/rename-pass.md), [batch-next7 all](reports/batch-next7-final.md), [batch-next8 all](reports/batch-next8-final.md), [batch-next9 all](reports/batch-next9-final.md), [batch-next10 last](reports/batch-next10-final.md), [batch-next11 pet overworld](reports/batch-next11-pet-overworld.md), [batch-next12 next](reports/batch-next12-next.md), [batch-next13 Pawmo](reports/batch-next13-pawmo.md), [batch-next14 restart first slice](reports/batch-next14-neighbor-crash.md)
 
 ## Rules of the build
 
@@ -46,10 +46,11 @@ Trainers learned how to steal the power of Pokemon. It was outlawed, but over ti
 - Generic attendants no longer all share the Mom, Daisy, Teala, and Scott bodies; battle bodies widened across 16 more adult donors.
 - FRLG placements remapped to adult bodies in data; Kanto stays unreachable from Hoenn for now.
 - All sprites fixed: every species and form front, back, icon and overworld is a person, Pawmo included. Summary, skill, equipment and battle menus wear class colors for all 18 classes, no leftover blue interface.
+- Restart first slice: direct edits to exact supplied Emerald only, neighbor house play-proven with no restart. Expansion build is not the deliverable.
 - Patch-only. No ROM is hosted here. Bring your own clean Emerald copy (USA, Europe, CRC32 1f1c08fb).
 
 Binary note: screenshots, sprites, patches and ROM files are binary and are not in this text snapshot. The cover image above is the repository cover already attached to this repo. See COVER.md.
 
 ## Release
 
-Release asset is the BPS patch only, never a ROM. Player patch built against clean Emerald (USA, Europe) CRC32 1f1c08fb, round-trip verified; binary patch is not in this text snapshot.
+Release asset is the BPS patch only, never a ROM. Restart first-slice BPS built against exact supplied Emerald CRC32 1f1c08fb, output CRC32 6bf79ab9, round-trip and neighbor-house play verified; binary patch is not in this text snapshot.
